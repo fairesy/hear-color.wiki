@@ -103,6 +103,8 @@ Uncaught InvalidStateError: Failed to execute 'createMediaStreamSource' on 'Audi
 
 
 ###150723.
+
+이틀동안 저 이상한 문제들을 해결을 못하고,
 껍데기뿐인 데모를 했다. 
 JS스터디에서 찬진오빠와 함께 invalid MediaStream 문제를 해결했다.
 
