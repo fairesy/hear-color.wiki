@@ -1,4 +1,4 @@
-150721. 
+###150721. 
 basic visualizer 만들기.
 [MDN에 튜토리얼](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API/Visualizations_with_Web_Audio_API)이 잘 되어있길래, "오! 그대로 하면 되겠군!!"이라고 하여 그대로 해보았지만 돌아가지 않았다.
 
@@ -102,7 +102,7 @@ Uncaught InvalidStateError: Failed to execute 'createMediaStreamSource' on 'Audi
 내일 찾아봐야지
 
 
-150723.
+###150723.
 껍데기뿐인 데모를 했다. 
 JS스터디에서 찬진오빠와 함께 invalid MediaStream 문제를 해결했다.
 
