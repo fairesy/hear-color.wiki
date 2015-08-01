@@ -120,7 +120,7 @@ load이벤트를 걸고 그 콜백 안에서 메소드를 불러서 해결.
 ```
 CORS는 python SimpleHTTPServer를 돌려서 해결했다. 
 
-이 파일은 demo/problem_solving.html.
+이 파일은 ~~demo/problem_solving.html.~~ demo/visualizer.html & demo/visualizer.js.
 
 ~~근데 왜 또 다른 파일 만들어서 거의 그대로 쓰는데 안되는거지...............~~
 
