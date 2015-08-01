@@ -5,7 +5,7 @@
 [Library](./Library)
 * [-api](./library_api)
 * [step1 : audio api wrapper](./library_audio_wrapper)
-    * [web audio school : part1](./libary_audio_wrapper_audioschool_01)
+    * [web audio school : part1](./Web Audio School : PART 1)
 
 [Visualizer](./Visualizer)
 * [basic-150723](./visualizer_basic)
