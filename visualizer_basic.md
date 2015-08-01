@@ -114,9 +114,9 @@ JS스터디에서 찬진오빠와 함께 invalid MediaStream 문제를 해결했
 
 load이벤트를 걸고 그 콜백 안에서 메소드를 불러서 해결.
 ```
-"DOMContentLoaded"와 "load"이벤트의 차이도 다시 확인!
-"DOMContentLoaded" : 문서의 뼈대만 완성되었을 때.
-"load" : src에 있는 경로들에서 컨텐츠까지 다 로드되었을 때.
+    "DOMContentLoaded"와 "load"이벤트의 차이도 까먹어서 새삼 확인 
+    "DOMContentLoaded" : 문서의 뼈대만 완성되었을 때.
+    "load" : src에 있는 경로들에서 컨텐츠까지 다 로드되었을 때.
 ```
 CORS는 python SimpleHTTPServer를 돌려서 해결했다. 
 
