@@ -13,5 +13,6 @@
 
 [Music to Color]
 * [음향이론](./frequency_spectrum)
+* [형용사-색채](./emotion-color)
 
 [Color to Music](./color_to_music)
