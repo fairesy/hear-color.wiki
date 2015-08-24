@@ -1,8 +1,3 @@
-
-![Imgur](http://i.imgur.com/dp06GHB.jpg)
-
-[출처링크](http://blog.naver.com/PostView.nhn?blogId=r_memory01&logNo=120175140888)
-
 #### 단색 이미지 스케일.
 ![Imgur](http://i.imgur.com/lV8wBYV.jpg)
 색이 가지고 있는 느낌의 차이를 시각적으로 한 눈에 볼 수 있도록 제시한 것이다. 단색 이미지 스케일 안에서 각각의 색들은 부드러운soft-딱딱한hard, 동적인dynamic-정적인static 이라는 두 축을 기준으로 각각의 위치를 가지고 있다. 이미지 스케일 상에서 가까운 거리에 위치하고 있는 색들은 비슷한 이미지를 가진다고 할 수 있으며 그 거리가 멀수록 이미지의 차이도 커진다. 
