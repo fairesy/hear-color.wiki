@@ -3,11 +3,23 @@
 
 [출처링크](http://blog.naver.com/PostView.nhn?blogId=r_memory01&logNo=120175140888)
 
+#### 단색 이미지 스케일.
 ![Imgur](http://i.imgur.com/lV8wBYV.jpg)
-![Imgur](http://i.imgur.com/WXZHYL0.jpg)
-![Imgur](http://i.imgur.com/TPDgija.jpg)
+색이 가지고 있는 느낌의 차이를 시각적으로 한 눈에 볼 수 있도록 제시한 것이다. 단색 이미지 스케일 안에서 각각의 색들은 부드러운soft-딱딱한hard, 동적인dynamic-정적인static 이라는 두 축을 기준으로 각각의 위치를 가지고 있다. 이미지 스케일 상에서 가까운 거리에 위치하고 있는 색들은 비슷한 이미지를 가진다고 할 수 있으며 그 거리가 멀수록 이미지의 차이도 커진다. 
+<strong>보통 색의 이미지는 색상보다는 색조에 의해 판단되는 경우가 많다.</strong>
 
-[출처링크](http://blog.daum.net/_blog/BlogTypeView.do?blogid=0c1rs&articleno=6)
+밝고 선명한 색조는 부드럽고 동적인 이미지 쪽에 가까우며 어두운 색은 딱딱한 이미지에 가깝다
+
+#### 배색 이미지 스케일. 
+![Imgur](http://i.imgur.com/WXZHYL0.jpg)
+단색과 마찬가지로 배색도 그들 간에 느낌 차이가 있다. 
+
+#### 형용사 이미지 스케일.
+![Imgur](http://i.imgur.com/TPDgija.jpg)
+컬러와 이미지 사이의 관련성을 연구하다 보면 이 둘을 연결시켜주는 다리인 형용사의 의미 차이를 스케일화시킬 수 있다. 
+
+[이미지 출처](http://blog.daum.net/_blog/BlogTypeView.do?blogid=0c1rs&articleno=6)
+[내용 출처](http://blog.daum.net/_blog/BlogTypeView.do?blogid=0ANVe&articleno=5563612&categoryId=0&regdt=20060911170310)
 
 ![Imgur](http://i.imgur.com/MJ3xQem.jpg)
 
