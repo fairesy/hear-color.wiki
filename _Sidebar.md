@@ -14,6 +14,7 @@ hear-color
 * [형용사-색채](./emotion-color)
 * [favicon 적용하기](./favicon)
 * [File API](./file_api)
+* [Web Worker](./web_worker)
 
 etc.
 * [도메인으로 접속하기](./node.js_virtualhost_setting)
