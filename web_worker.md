@@ -23,23 +23,23 @@ HTML5 핵심 API 책을 참조하였다.
 워커에서 메시지가 전송되면 부모 Worker객체에서 **message이벤트**가 발생합니다. 
 
 따라서 여기에 message 이벤트 핸들러를 지정해야 합니다.
-메시지 이벤트 핸들러에서는 이벤트 객체의 data 속성에서 워커에서 전송되어 온 메시지 데이터를 얻을 수 있습니다.
-
-Worker객체의 <code>postMessage()</code>함수를 사용해서 워커에 처리 시작을 알리는 메시지(<code>"start"</code>)를 전송합니다. 
-
-워커는 "start"문자열을 받으면 프로세스를 시작합니다. 
+메시지 이벤트 핸들러에서는 이벤트 객체의 data 속성에서 워커에서 전송되어 온 메시지 데이터를 얻을 수 있습니다. 
         
 ```javascript
     //hear-color.js
     audioAnyaliserWorker.on("message", function(){
-        audioAnyaliserWorker.postMessage("start");//워커는 자기가 할 일을 시작합니다. 
-        
         if(종료조건){
             audioAnyaliserWorker.terminate();//워커의 작업을 취소하고, 워커와의 연결을 완전히 차단합니다. 
         }
     });
 ```
+Worker객체의 <code>postMessage()</code>함수를 사용해서 워커에 처리 시작을 알리는 메시지(<code>"start"</code>)를 전송합니다. 
 
+워커는 "start"문자열을 받으면 프로세스를 시작합니다.
+```javascript
+//hear-color.js
+audioAnyaliserWorker.postMessage("start");//워커는 자기가 할 일을 시작합니다. 
+```
 
 부모에게서 메시지가 전송되어 오면 <code>self</code> 객체에 message 이벤트가 발생합니다. 이 self 객체는 워커 쪽 스크립트에서 사용할 전역 변수이므로 변수를 선언할 필요는 없습니다. 이 self 객체는 부모쪽 스크립트에서 말하자면 window객체와 같은 역할을 합니다. 대신 브라우저의 창이나 문서를 제어할 수는 없습니다. 
 ```javascript
