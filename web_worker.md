@@ -26,12 +26,13 @@ HTML5 핵심 API 책을 참조하였다.
 메시지 이벤트 핸들러에서는 이벤트 객체의 data 속성에서 워커에서 전송되어 온 메시지 데이터를 얻을 수 있습니다. 
         
 ```javascript
-    //hear-color.js
-    audioAnyaliserWorker.on("message", function(){
-        if(종료조건){
-            audioAnyaliserWorker.terminate();//워커의 작업을 취소하고, 워커와의 연결을 완전히 차단합니다. 
-        }
-    });
+//hear-color.js
+audioAnyaliserWorker.on("message", function(){
+    if(종료조건){
+        //워커의 작업을 취소하고, 워커와의 연결을 완전히 차단합니다.
+        audioAnyaliserWorker.terminate(); 
+    }
+});
 ```
 Worker객체의 <code>postMessage()</code>함수를 사용해서 워커에 처리 시작을 알리는 메시지(<code>"start"</code>)를 전송합니다. 
 
