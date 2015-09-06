@@ -12,6 +12,7 @@ hear-color
 * [basic-150723](./visualizer_basic)
 * [음향이론](./frequency_spectrum)
 * [형용사-색채](./emotion-color)
+* [favicon 적용하기](./favicon)
 * [File API](./file_api)
 
 etc.
