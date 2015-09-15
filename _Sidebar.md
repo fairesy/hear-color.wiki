@@ -18,3 +18,4 @@ hear-color
 
 etc.
 * [도메인으로 접속하기](./node.js_virtualhost_setting)
+* [bind 구현체](./inside_bind)
